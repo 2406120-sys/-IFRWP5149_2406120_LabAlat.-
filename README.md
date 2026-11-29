@@ -3,4 +3,4 @@ Nama    : Najwa Sofwatul Ilmi
 Kelas   : Informatika_C
 
 
-Pertemuan 7
+pertemuan 7
